@@ -1,0 +1,472 @@
+*{
+    margin: none;
+    padding: none;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+body{
+    background: linear-gradient(#2525ba,#1a1818,#d1cfcf) center center no-repeat;
+    background-size: cover;
+    height: auto;
+}
+header{
+    width: 100%;
+    height: 40px;
+    position: relative;
+}
+.LD{
+    position: absolute;
+    left: 50px;
+    font-weight: bold;
+    color: white;
+}
+nav{
+    width: 99%;
+    height: 50px;
+    display: flex;
+    position: fixed;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(#0000ff,#2323e0,#4949cb);
+    opacity: 50;
+    border-radius: 20px;
+    z-index: 100;
+}
+.Nul{
+    width: 80%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+}
+.Nul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.5s ease-in-out;
+}
+.Nul li a:hover{
+    color: #2b2b2b;
+}
+.NM{
+    position: absolute;
+    right: 20px;
+    display: none;
+}
+.NM i{
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.5s ease-in-out;
+}
+.NM i:hover{
+    color: #2b2b2b;
+}
+.NDropDown{
+    position: absolute;
+    top: 40px;
+    right: -20px;
+    width: 200px;
+    height: 400px;
+    background: linear-gradient(#0000ff,#2323e0,#4949cb);
+    border-radius: 20px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+.NDropDown ul{
+    position: relative;
+    left: -80px;
+    height: 100%;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.NDropDown h1{
+    position: absolute;
+    top: 10px;
+    left: 50px;
+    color: white;
+    font-weight: bold;
+}
+.NDropDown ul li a{
+    position: absolute;
+    color: white;
+    text-decoration: none;    
+    transition: 0.5s ease-in-out;
+    cursor: pointer;
+}
+.NDropDown ul li a:hover{
+    color: #2b2b2b;
+}
+.NM:focus-within .NDropDown{
+    display: block;
+}
+main{
+    width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 10;
+}
+.S1{
+    width: 98%;
+    height: 100vh;
+    background: blue;
+    position: relative;
+    top: 20px;
+    display: flex;
+    justify-self: center;
+    border-radius: 20px;
+}
+.S1PD{
+    width: 100%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.S1PDI{
+    width: 203px;
+    height: 269px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid #7c7cff;
+    border-radius: 100px; 
+    transition:all 0.5s ease-in-out;   
+    cursor: pointer;
+}
+.S1PDI:hover{
+    box-shadow: 7px 7px 7px #7c7cff;
+    transform: translateY(-10px);
+}
+.S1PDI img{
+    width: 200px;
+    border-radius: 100px;
+}
+.S1PD h2{
+    color: white;
+}
+.S1PD p{
+    color: white;
+    max-width: 800px;
+    text-align: center;
+}
+aside{
+    width: 100%;
+    height: 150vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.grid{
+    width: 90%;
+    height: auto;
+    top: 50px;
+    background: linear-gradient(#1313db, #2929a0, #3e3e83);
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+.griditem{
+    margin-left: 70px;
+    width: 200px;
+    height: 200px;
+    cursor: pointer;
+}
+#G1{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_yL8NJcwTgoJPpNTSeZ12-cMHzxU9USeO0vqmuFVdJfK6LxrIFnVgneI&s=10) center center no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 100px;
+}
+#G2{
+    background: url(images/purple-css-logo-removebg-preview.png) center center no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 100px;
+}
+#G3{
+    background: url(https://i0.wp.com/techprimelab.com/wp-content/uploads/2020/06/SCSS-or-CSS.jpg?fit=1024%2C576&ssl=1) center center no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 100px;
+}
+#G4{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXtR3ZbUep044uvCpnykQBnY4i4rBHHdkmxyDLRISsirW4SXayA_33I90&s=10) center center no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 100px;
+}
+#G5{
+    background: url(images/images-removebg-preview\ \(6\).png) center center no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 100px;
+}
+#G6{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp5Nqv3uNuzUHIhbNVqFvfrqC9GMOXUH4c_6nmROPf6gvpHlRSO59qibhr&s=10) center center no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 100px;
+}
+#G7{
+    background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlFs_mYjPZ0-CwCJ-tWudV8Gw1Kpy7auUvT-elHtMrXO3l5uXzQTy1b-U&s=10) center center no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 100px;
+}
+#G8{
+    background: url(images/79-796249_arduino-uno-hd-png-download-removebg-preview.png) center center no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 100px;
+}
+#G9{
+    background: url(https://pbs.twimg.com/profile_images/1542647040756568064/YbE5Hs-5_400x400.jpg) center center no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 100px;
+}
+form{
+    width: 99%;
+    min-height: 120vh;
+    background: linear-gradient(#3434c3,#5151e6,rgb(131, 131, 230));
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    align-self: center;
+    color: white;
+    border-radius: 20px;
+    position: relative;
+}
+.TD{
+    position: absolute;
+    top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    position: relative;
+    color: white;
+}
+.FLD{
+    position: absolute;
+    top: 200px;
+    left: 130px;
+}
+.NL{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.NI{
+    width: 200px;
+    height: 30px;
+    padding-left: 20px;
+    border: none;
+    outline: none;
+    background-color: #7c7cff;
+    color: white;
+    margin-right: 10px;
+    border-radius: 10px;
+    transition: 0.5s ease-in-out;
+}
+.NI:focus{
+    box-shadow: 10px 10px 10px #5d5dbd;
+    transform: translateY(-10px);
+}
+#SNI{
+    margin-right: 31px;
+}
+.NI::placeholder{
+    color: white;
+}
+.EI{
+    position: absolute;
+    top: 150px;
+    left: 0px;
+    width: 340px;
+    height: 30px;
+    padding-left: 20px;
+    border: none;
+    outline: none;
+    background-color: #7c7cff;
+    color: white;
+    margin-right: 10px;
+    border-radius: 10px;
+    transition: 0.5s ease-in-out;
+}
+.EI::placeholder{
+    color: white;
+}
+.EL p{
+    position: absolute;
+    left: 5px;
+    top: 100px;
+}
+.EI:focus{
+    box-shadow: 10px 10px 10px #5d5dbd;
+    transform: translateY(-10px);
+}
+.FLD button{
+    position: absolute;
+    top: 200px;
+    left: 0px;
+    width: 100px;
+    height: 27px;
+    background: blue;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    transition: 0.5s ease-in-out;
+    cursor: pointer;
+}
+.FLD button:hover{
+    box-shadow: 10px 10px 10px #1111e2;
+    transform: translateY(-10px);
+}
+.FM{
+    position: absolute;
+    right: 20px;
+    top: 200px;
+}
+.FM iframe{
+    max-width: 400px;
+    border-radius: 20px;
+}
+footer{
+    position: relative;
+    width: 100%;
+    height: 20vh;
+    margin-top: 10px;
+    background: linear-gradient(#5050f9,#6565ea,#3939e3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+footer::before{
+    position: absolute;
+    left: 0;
+    content: '';
+    background: url(images/unnamed-removebg-preview.png) center center no-repeat;
+    background-size: cover;
+    width: 100px;
+    height: 100px;
+}
+footer::after{
+    position: absolute;
+    right: 0;
+    content: '';
+    background: url(images/images-removebg-preview\ \(7\).png) center center no-repeat;
+    background-size: cover;
+    width: 100px;
+    height: 100px;
+}
+footer h1{
+    color: white;
+}
+@media screen and (max-width:984px){
+        aside{
+            height: 180vh;
+        }
+        .grid{
+            grid-template-columns: repeat(2,1fr);
+            margin-top: 100px;
+        }
+        .griditem{
+            margin-left: 15px;
+            justify-self: center;
+        }
+        form{
+            height: 150vh;
+        }
+        .FM{
+            position: absolute;
+            top: 500px;
+            left: 40px;
+        }
+        .FLD{
+            left: 90px;
+        }
+}
+@media screen and (max-width:550px){
+        .NM{
+            display: block;
+        }
+        .Nul{
+            display: none;
+        }
+        .S1{
+            left: 0;
+        }
+        aside{
+            height: 320vh;
+        }
+        .grid{
+            grid-template-columns: repeat(1,1fr);
+            margin-top: 100px;
+        }
+        .griditem{
+            justify-self: center;
+        }
+        .FM iframe{
+            width: 250px;
+        }
+        .FLD{
+            left:  20px;
+        }
+        .NI{
+            width: 150px;
+        }
+        .EI{
+            width: 280px;
+            margin-top: 10px;
+        }
+        .EL p{
+            margin-top: 20px;
+        }
+}
+@media screen and (max-width:350px){
+        .LD{
+            display: none;
+        }
+        .NM{
+            right: 50%;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .NDropDown{
+            left: -100px;
+        }
+        .FM{
+            left: 0;
+        }
+        .FM iframe{
+            width: 200px;
+        }
+        .FLD{
+            left:   0px;
+            top: 220px;
+        }
+        .NI{
+            width: 150px;
+        }
+        .EI{
+            width: 250px;
+        }
+        .EL p{
+            margin-top: 25px;
+        }
+}
